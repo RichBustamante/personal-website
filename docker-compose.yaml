@@ -1,0 +1,13 @@
+services:
+  vite-site:
+    build: .
+    container_name: personal-website
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    networks:
+      - web
+
+networks:
+  web:
+    driver: bridge

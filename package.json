@@ -4,7 +4,6 @@
   "description": "Richard Bustamante's personal website",
   "private": true,
   "type": "module",
-  "homepage": "https://richBustamante.github.io/personal-website/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
