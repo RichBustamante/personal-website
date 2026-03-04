@@ -1,12 +1,15 @@
 services:
-  vite-site:
+  personal-website:
     build: .
     container_name: personal-website
     restart: unless-stopped
     ports:
       - "80:80"
+      - "443:443"
     networks:
       - web
+    volumes:
+      - ./certs:/etc/nginx/certs:ro      
 
 networks:
   web:
